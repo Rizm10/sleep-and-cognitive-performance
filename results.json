@@ -1,0 +1,44 @@
+{
+  "mean_reaction_speed": {
+    "n": 20,
+    "baseline": 4.3573,
+    "deprived": 4.096749999999999,
+    "baseline_sd": 0.4565852776749089,
+    "deprived_sd": 0.5007403860390395,
+    "percent_change": -5.979620407132879,
+    "n_slower": 15,
+    "n_faster": 5,
+    "n_same": 0,
+    "paired_mean_diff": -0.26055,
+    "paired_mean_diff_ci95": [
+      -0.4290765413247729,
+      -0.0920234586752271
+    ],
+    "wilcoxon_p": 0.006389617919921875
+  },
+  "slowest_10pct_speed": {
+    "n": 20,
+    "baseline": 3.5262499999999997,
+    "deprived": 3.21775,
+    "baseline_sd": 0.42237709205724794,
+    "deprived_sd": 0.44335691633621543,
+    "percent_change": -8.748670684154547,
+    "n_slower": 14,
+    "n_faster": 6,
+    "n_same": 0,
+    "paired_mean_diff": -0.3085,
+    "paired_mean_diff_ci95": [
+      -0.4999702212612861,
+      -0.11702977873871392
+    ],
+    "wilcoxon_p": 0.00365447998046875
+  },
+  "relative_contrast": {
+    "difference_pp": -2.4923007090118885,
+    "ci95": [
+      -5.339835571033605,
+      0.35523415300982775
+    ],
+    "paired_t_p": 0.08268797665092492
+  }
+}
